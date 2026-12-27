@@ -42,16 +42,24 @@ public class Main {
 
         ProductPanel products = new ProductPanel();
         SalesPanel sales = new SalesPanel();
+        CustomerPanel customers = new CustomerPanel();
+        ReportPanel reports = new ReportPanel();
 
         JTabbedPane tabs = new JTabbedPane();
         tabs.addTab("Products", products);
         tabs.addTab("Sales", sales);
+        tabs.addTab("Customers", customers);
+        tabs.addTab("Reports", reports);
 
         tabs.addChangeListener(e -> {
             products.load();
             sales.load();
+            customers.load();
+            reports.load();
         });
 
+
+        
         JFrame frame = new JFrame("Fashion Store");
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         frame.add(tabs);
