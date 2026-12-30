@@ -1,73 +1,57 @@
+# Fashion Store Management System
 
-# 👗 Fashion Store Management System
+A Java Swing and MySQL based Fashion Store Management System.
 
-A simple and elegant Fashion Store Management System developed to manage products and sales. This project includes a Java desktop application and a modern fashion e-commerce website frontend.
-
----
-
-## 🛠️ Technologies Used
-
-- Java
-- Java Swing
-- MySQL
-- HTML5
-- CSS3
-- JavaScript
-- Maven
-
-## ✨ Features
-
-### 💻 Desktop Application
+## Features
 - Admin Login
 - Product Management
 - Sales Management
-- MySQL Database Integration
+- Automatic Stock Updates
+- Customer Management
+- Customer Purchase History
+- Daily Sales Reports
+- Top 5 Best-Selling Products
 
-### 🌐 Fashion Store Website
-- Elegant Home Page
-- Product Collection
-- Product Search
-- Shopping Cart
-- Add to Cart
-- Remove Products
-- Automatic Total Price Calculation
+## Technologies
+- Java
+- Java Swing
+- MySQL
+- Maven
 
-## 🎨 Website Preview
+## Installation
 
-The website uses a simple and elegant design with a white and beige colour theme.
+1. Install Java JDK 21 or later.
+2. Install MySQL Server.
+3. Clone this repository.
+4. Open the project in VS Code.
+5. Create the database by running `schema.sql`.
+6. Run `add_customers.sql` after `schema.sql` to create the customers table.
+7. Create a file named `db.properties` in the project root folder.
 
-## 📂 Project Structure
+Add your own database details to `db.properties`:
 
-```text
-Fashion-Store/
-│
-├── src/
-│   └── main/
-│       └── java/
-│
-├── web/
-│   ├── index.html
-│   ├── style.css
-│   └── script.js
-│
-├── schema.sql
-├── db.properties.example
-├── pom.xml
-└── README.md
+```properties
+url=jdbc:mysql://localhost:3306/fashion_store
+user=root
+password=YOUR_PASSWORD
 ```
 
-## 🚀 How to Run the Website
+Replace `YOUR_PASSWORD` with your own MySQL password.
 
-1. Download or clone this repository.
-2. Open the `web` folder.
-3. Open `index.html` in a web browser.
+**Never upload your actual `db.properties` file or database password to GitHub.**
 
-## 🗄️ Database
+## Run the Project
 
-The desktop application uses MySQL to store product and sales information.
+Run the following Maven command:
 
-**Note:** The website frontend is currently a standalone demo and is not yet connected to the MySQL database.
+```bash
+mvn clean compile
+mvn exec:java "-Dexec.mainClass=com.fashionstore.Main"
+```
 
-## 👨‍💻 Developer
+## Default Login
 
-Fashion Store Management System
+- Username: admin
+- Password: admin123
+
+Change the default password before using this application in a real environment.
