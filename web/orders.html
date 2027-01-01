@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Orders | Elegance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">ELEGANCE.</h2>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#products">Products</a></li>
+                <li><a href="orders.html">My Orders</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Order History -->
+    <section class="orders-page">
+        <p class="subtitle">YOUR PURCHASES</p>
+        <h1>My Orders</h1>
+        <p class="orders-description">
+            View your previous purchases at Elegance.
+        </p>
+
+        <div class="orders-search">
+            <input
+                type="text"
+                id="order-customer-name"
+                placeholder="Enter your name"
+            >
+
+            <button onclick="loadOrderHistory()">
+                View My Orders
+            </button>
+        </div>
+
+        <div id="order-history">
+            Enter your name to view your orders.
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>ELEGANCE.</h2>
+        <p>© 2026 Elegance Fashion Store. All Rights Reserved.</p>
+    </footer>
+
+    <script src="orders.js"></script>
+</body>
+</html>

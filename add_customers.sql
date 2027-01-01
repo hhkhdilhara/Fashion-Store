@@ -6,4 +6,5 @@ CREATE TABLE customers (
     name VARCHAR(100) NOT NULL,
     phone VARCHAR(20) NOT NULL UNIQUE
 );
+
 SHOW TABLES;
