@@ -1,3 +1,7 @@
 target/
 *.class
 db.properties
+
+
+fashion-store-api/fashion-store-api/src/main/resources/application.properties
+**/target/
