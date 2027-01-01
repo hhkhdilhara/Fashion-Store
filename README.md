@@ -134,3 +134,87 @@ Make sure the Spring Boot API and MySQL server are running.
 Developed as a Fashion Store Management System project.
 
 **Project Name:** ELEGANCE – Fashion Store
+
+
+## Running the Project on Another Computer
+
+To run this project on another computer, follow these steps.
+
+### 1. Install Required Software
+
+Install the following:
+- JDK 21 or later
+- MySQL Server
+- Visual Studio Code
+- Git
+- Maven (if not using the Maven Wrapper)
+
+### 2. Clone the Repository
+
+```bash
+git clone https://github.com/hhkhdilhara/Fashion-Store.git
+```
+
+Open the cloned `fashion-store` folder in VS Code.
+
+### 3. Set Up the Database
+
+1. Start MySQL Server.
+2. Open `schema.sql` in VS Code or MySQL Workbench.
+3. Run the SQL script.
+4. Run `add_customers.sql` if required.
+
+### 4. Configure the Desktop Application
+
+1. Copy `db.properties.example`.
+2. Rename the copy to `db.properties`.
+3. Enter your own local MySQL username and password.
+4. Save the file.
+
+Do not upload `db.properties` to GitHub.
+
+### 5. Configure the Spring Boot API
+
+Create a local `application.properties` file inside:
+
+`fashion-store-api/fashion-store-api/src/main/resources/`
+
+Add the following configuration:
+
+```properties
+spring.application.name=fashion-store-api
+spring.datasource.url=jdbc:mysql://localhost:3306/fashion_store
+spring.datasource.username=root
+spring.datasource.password=YOUR_MYSQL_PASSWORD
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+spring.jpa.hibernate.ddl-auto=none
+spring.jpa.show-sql=true
+server.port=8081
+```
+
+Replace `YOUR_MYSQL_PASSWORD` with your own MySQL password.
+
+Do not upload this file containing your password to GitHub.
+
+### 6. Run the Spring Boot API
+
+Open the terminal inside the folder containing `pom.xml`.
+
+```bash
+.\mvnw.cmd spring-boot:run
+```
+
+The API will run at:
+
+`http://localhost:8081`
+
+### 7. Run the Website
+
+Open `web/index.html` using VS Code Live Server.
+
+Make sure MySQL and the Spring Boot API are running before using the website.
+
+### Important
+
+Each computer needs its own local database configuration. Never share your actual database password through GitHub.
+
